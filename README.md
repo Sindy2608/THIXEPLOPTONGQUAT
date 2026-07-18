@@ -1,47 +1,32 @@
-# BÀI KIỂM TRA XẾP LỚP TIẾNG ANH
-## THIẾU NIÊN CUỐI TUẦN
+# BÀI KIỂM TRA XẾP LỚP TIẾNG ANH TỔNG QUÁT
+
+Website tĩnh dùng trực tiếp trên GitHub Pages.
 
 ## Nội dung
-- Beyond Placement Test – Grammar and Vocabulary.
-- 60 câu trắc nghiệm, không gồm 20 câu Reading.
-- Thời gian: 30 phút.
-- Không có audio.
-- Chấm điểm và hiển thị kết quả trực tiếp trên màn hình.
 
-## Quy đổi xếp lớp
-- 0–9 câu đúng: Thiếu niên 1A
-- 10–19 câu đúng: Thiếu niên 2A
-- 20–29 câu đúng: Thiếu niên 3A
-- 30–60 câu đúng: Thiếu niên 4A
+- 85 câu hỏi hiển thị liên tục trên một trang để học viên cuộn xuống làm hết bài.
+- Thời gian làm bài: 60 phút.
+- Thông tin bắt buộc: họ và tên, ngày tháng năm sinh, số điện thoại.
+- Chấm điểm và hiển thị gợi ý xếp lớp trực tiếp trên màn hình.
+- Không gửi dữ liệu đến Google Sheets.
+- Có nút **LÀM BÀI LẠI** sau khi nộp hoặc hết giờ.
 
-## File cần upload lên thư mục gốc của GitHub Pages
-1. `index.html`
-2. `logo-cfl.jpg`
-3. `logo-35y.jpg`
+## Xếp lớp
+
+- 0–25 câu đúng: A1-1
+- 26–45 câu đúng: A2-1
+- 46–65 câu đúng: A2-3
+- 66–80 câu đúng: B1-2
+- 81–85 câu đúng: Ôn B1
 
 ## Triển khai GitHub Pages
-1. Tạo repository mới trên GitHub.
-2. Upload ba file ở trên vào thư mục gốc.
-3. Vào **Settings → Pages**.
-4. Chọn **Deploy from a branch**.
-5. Chọn branch `main` và thư mục `/root`, sau đó lưu.
-6. Mở địa chỉ GitHub Pages và kiểm tra trên máy tính lẫn điện thoại.
 
-## Chức năng
-- Timer tự chạy 30 phút và tiếp tục đúng thời gian còn lại khi tải lại trang.
-- Tự lưu thông tin thí sinh và câu trả lời bằng `localStorage`.
-- Cảnh báo khi còn 5 phút và 1 phút.
-- Hết giờ tự động nộp, khóa bài, chấm điểm và hiển thị kết quả.
-- Nộp chủ động có cảnh báo số câu chưa làm.
-- Kết quả gồm họ tên, ngày sinh, số điện thoại, số câu đúng và gợi ý xếp lớp.
-- Có nút **LÀM BÀI LẠI** để xóa lượt cũ và bắt đầu lại 30 phút.
-- Có nút in kết quả và các nút gọi điện liên hệ.
+Upload ba file sau vào cùng thư mục gốc của repository:
 
-## Kiểm tra trước khi bàn giao
-- Logo CFL ở bên trái, logo 35 năm ở bên phải.
-- Hiển thị liên tục đủ 60 câu trên cùng một trang; câu 1–40 có A–C, câu 41–60 có A–D.
-- Khi chọn đáp án, toàn bộ ô phương án được làm nổi bật.
-- Không có phần Reading và không có audio.
-- Điểm quy đổi đúng theo bốn mức đã cung cấp.
-- Không có mã Google Apps Script hoặc kết nối Google Sheets.
-- Tiêu đề được ngắt thành hai dòng theo thiết kế yêu cầu.
+- `index.html`
+- `logo-cfl.jpg`
+- `logo-35y.jpg`
+
+Sau đó vào **Settings → Pages**, chọn nhánh cần xuất bản và thư mục `/root`.
+
+Bài làm, câu trả lời và timer được lưu bằng `localStorage`. Khi tải lại trang, thời gian và đáp án vẫn được khôi phục. Nút **LÀM BÀI LẠI** xóa phiên cũ và bắt đầu một phiên mới 60 phút.
